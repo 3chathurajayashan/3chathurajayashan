@@ -40,19 +40,27 @@ Software Engineering undergraduate at SLIIT, building high‑availability system
 
 **Frontend**
 <br>
-<sub>React · Next.js · TypeScript · Tailwind CSS · Vue · Svelte</sub>
+<sub>React · Next.js · TypeScript · Tailwind CSS · Framer Motion · GSAP · Vue · Svelte</sub>
 
 **Backend**
 <br>
-<sub>Spring Boot · NestJS · FastAPI · Node.js · PostgreSQL</sub>
+<sub>Spring Boot · Node.js · Express · NestJS · FastAPI · PostgreSQL · MongoDB</sub>
+
+**APIs & Communication**
+<br>
+<sub>RESTful APIs · GraphQL · WebSockets · gRPC</sub>
+
+**Database & Storage**
+<br>
+<sub>PostgreSQL · MongoDB · Redis · Prisma ORM · Mongoose</sub>
 
 **Mobile**
 <br>
 <sub>Flutter · React Native · Expo</sub>
 
-**Cloud & Infrastructure**
+**DevOps & Cloud**
 <br>
-<sub>AWS · Docker · Kubernetes · Terraform · GitHub Actions</sub>
+<sub>AWS · Docker · Kubernetes · Terraform · Vercel · GitHub Actions</sub>
 
 **AI / Machine Learning**
 <br>
