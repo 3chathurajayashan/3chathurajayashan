@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="300" rx="24" fill="#0B1230"/>
+  <text x="48" y="58" font-size="26" font-weight="700" fill="#FFFFFF">How I ship</text>
+  <path id="loop" d="M120 120H880A50 50 0 0 1 880 220H120A50 50 0 0 1 120 120Z" fill="none" stroke="#4C6FFF" stroke-width="8"/>
+  <g fill="#0B1230" stroke="#FFFFFF" stroke-width="4">
+    <circle cx="200" cy="120" r="10"/><circle cx="500" cy="120" r="10"/><circle cx="800" cy="120" r="10"/>
+    <circle cx="800" cy="220" r="10"/><circle cx="500" cy="220" r="10"/><circle cx="200" cy="220" r="10"/>
+  </g>
+  <g font-size="18" fill="#FFFFFF" text-anchor="middle">
+    <text x="200" y="155">Plan</text><text x="500" y="155">Build</text><text x="800" y="155">Test</text>
+    <text x="800" y="258">Secure</text><text x="500" y="258">Deploy</text><text x="200" y="258">Monitor</text>
+  </g>
+  <circle r="11" fill="#5CE1E6"><animateMotion dur="8s" repeatCount="indefinite"><mpath href="#loop"/></animateMotion></circle>
+</svg>
