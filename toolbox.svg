@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="330" rx="24" fill="#0B1230"/>
+  <text x="48" y="58" font-size="26" font-weight="700" fill="#FFFFFF">Also in the toolbox</text>
+  <g stroke-width="6" stroke-linecap="round">
+    <path d="M50 92V118" stroke="#4C6FFF"/><path d="M50 138V164" stroke="#E5484D"/><path d="M50 184V210" stroke="#0F9D8A"/><path d="M50 230V256" stroke="#E08A00"/><path d="M50 276V302" stroke="#8B7CFF"/>
+  </g>
+  <g font-size="18" font-weight="700" fill="#FFFFFF">
+    <text x="72" y="111">Frontend and mobile</text><text x="72" y="157">Motion and 3D</text><text x="72" y="203">Cloud and security</text><text x="72" y="249">Monitoring and AI</text><text x="72" y="295">State and data</text>
+  </g>
+  <g font-size="17" fill="#B8C3E8">
+    <text x="330" y="111">Svelte, Solid, React Native, Ionic, Expo</text>
+    <text x="330" y="157">Framer, GSAP, Three.js, Lottie</text>
+    <text x="330" y="203">AWS, Azure, GCP, DigitalOcean, Ansible, Nginx, Snyk, GitHub Actions</text>
+    <text x="330" y="249">Prometheus, Grafana, ELK Stack, JAX, NLTK</text>
+    <text x="330" y="295">Redux, Zustand, React Query, Vite</text>
+  </g>
+</svg>
