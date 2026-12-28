@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="400" rx="24" fill="#FFFFFF" stroke="#D8DEEA"/>
+  <text x="48" y="58" font-size="26" font-weight="700" fill="#0B1230">Journey so far</text>
+  <g stroke="#E6EAF3"><path d="M250 90V360M390 90V360M530 90V360M670 90V360M810 90V360M950 90V360"/></g>
+  <g font-size="14" fill="#5B6685" text-anchor="middle">
+    <text x="250" y="382">2022</text><text x="390" y="382">2023</text><text x="530" y="382">2024</text><text x="670" y="382">2025</text><text x="810" y="382">2026</text><text x="950" y="382">2027</text>
+  </g>
+  <g font-size="16" fill="#0B1230">
+    <text x="48" y="115">SLIIT degree</text>
+    <text x="48" y="157">Hospital system</text>
+    <text x="48" y="199">E-commerce platform</text>
+    <text x="48" y="241">AI research</text>
+    <text x="48" y="283">AI car recommendation</text>
+    <text x="48" y="325">Cloud and DevOps</text>
+  </g>
+  <g stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M250 110H950" stroke="#0B1230"/>
+    <path d="M413 152H483" stroke="#E5484D"/>
+    <path d="M448 194H530" stroke="#3457E8"/>
+    <path d="M483 236H810" stroke="#E08A00"/>
+    <path d="M530 278H600" stroke="#E08A00"/>
+    <path d="M530 320H810" stroke="#0F9D8A"/>
+  </g>
+</svg>
