@@ -1,18 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <defs>
-    <clipPath id="c"><rect width="1000" height="320" rx="24"/></clipPath>
-    <filter id="f" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter>
+    <clipPath id="c"><rect width="1000" height="420" rx="24"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050816"/><stop offset="1" stop-color="#1B1658"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5CE1E6"/><stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="-300" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset=".5" stop-color="#5CE1E6"/><stop offset="1" stop-color="#FFFFFF"/>
+      <animate attributeName="x1" values="-300;1000" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1300" dur="5s" repeatCount="indefinite"/>
+    </linearGradient>
   </defs>
   <g clip-path="url(#c)">
-    <rect width="1000" height="320" fill="#070B1F"/>
-    <g filter="url(#f)" opacity=".75">
-      <circle cx="180" cy="60" r="130" fill="#4C6FFF"><animate attributeName="cx" values="180;430;180" dur="12s" repeatCount="indefinite"/></circle>
-      <circle cx="760" cy="270" r="140" fill="#0FB5A6"><animate attributeName="cx" values="760;540;760" dur="14s" repeatCount="indefinite"/></circle>
-      <circle cx="880" cy="40" r="100" fill="#8B5CF6"><animate attributeName="cy" values="40;170;40" dur="10s" repeatCount="indefinite"/></circle>
+    <rect width="1000" height="420" fill="url(#sky)"/>
+    <g fill="#FFFFFF">
+      <circle cx="80" cy="50" r="2"/><circle cx="210" cy="110" r="1.5"/><circle cx="330" cy="35" r="1.5"/><circle cx="660" cy="45" r="2"/><circle cx="790" cy="120" r="1.5"/><circle cx="920" cy="60" r="2"/>
+      <animate attributeName="opacity" values="1;.3;1" dur="3s" repeatCount="indefinite"/>
     </g>
-    <g text-anchor="middle" fill="#FFFFFF">
-      <text x="500" y="165" font-size="72" font-weight="700" letter-spacing="-2">Chathura Jayashan</text>
-      <text x="500" y="215" font-size="21">Full-stack development, DevSecOps and AI</text>
+    <path d="M350 280A150 150 0 0 1 650 280Z" fill="url(#sun)" opacity=".55"/>
+    <rect y="280" width="1000" height="140" fill="#070B1F"/>
+    <g stroke="#4C6FFF" stroke-width="1.5" fill="none">
+      <path d="M0 280H1000"/>
+      <path d="M500 280L-700 420M500 280L-400 420M500 280L-150 420M500 280L100 420M500 280L300 420M500 280V420M500 280L700 420M500 280L900 420M500 280L1150 420M500 280L1400 420M500 280L1700 420"/>
+      <path><animate attributeName="d" values="M0 280H1000;M0 420H1000" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 1" dur="3s" repeatCount="indefinite"/></path>
+      <path><animate attributeName="d" values="M0 280H1000;M0 420H1000" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 1" dur="3s" begin="-1s" repeatCount="indefinite"/></path>
+      <path><animate attributeName="d" values="M0 280H1000;M0 420H1000" calcMode="spline" keyTimes="0;1" keySplines=".6 0 1 1" dur="3s" begin="-2s" repeatCount="indefinite"/></path>
+    </g>
+    <g text-anchor="middle">
+      <text x="500" y="150" font-size="80" font-weight="800" letter-spacing="-2" fill="url(#shine)">Chathura Jayashan</text>
+      <text x="500" y="196" font-size="21" fill="#C9D2FF">Full-stack development, DevSecOps and AI</text>
     </g>
   </g>
 </svg>
