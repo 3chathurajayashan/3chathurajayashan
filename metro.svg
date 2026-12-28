@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 850" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1000" height="850" rx="24" fill="#FFFFFF" stroke="#D8DEEA"/>
+
+  <g fill="#0B1230">
+    <text x="48" y="100" font-size="62" font-weight="700" letter-spacing="-2">Chathura Jayashan</text>
+    <text x="50" y="142" font-size="21">Software Engineering Undergraduate, SLIIT</text>
+    <text x="50" y="172" font-size="17" fill="#5B6685">Full-stack development, DevSecOps and AI. Every line leads to production.</text>
+  </g>
+
+  <g fill="none" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
+    <path id="a" d="M190 260H790L925 395" stroke="#3457E8"/>
+    <path id="b" d="M190 350H880L925 395" stroke="#E5484D"/>
+    <path id="c" d="M190 440H880L925 395" stroke="#0F9D8A"/>
+    <path id="d" d="M190 530H790L925 395" stroke="#E08A00"/>
+  </g>
+
+  <g font-size="19" font-weight="700">
+    <text x="48" y="267" fill="#3457E8">Interface</text>
+    <text x="48" y="357" fill="#E5484D">Backend</text>
+    <text x="48" y="447" fill="#0F9D8A">DevSecOps</text>
+    <text x="48" y="537" fill="#E08A00">Intelligence</text>
+  </g>
+
+  <g fill="#FFFFFF" stroke="#0B1230" stroke-width="3">
+    <g transform="translate(0 260)"><circle cx="240" r="8"/><circle cx="370" r="8"/><circle cx="500" r="8"/><circle cx="630" r="8"/><circle cx="750" r="8"/></g>
+    <g transform="translate(0 350)"><circle cx="240" r="8"/><circle cx="370" r="8"/><circle cx="500" r="8"/><circle cx="630" r="8"/><circle cx="750" r="8"/></g>
+    <g transform="translate(0 440)"><circle cx="240" r="8"/><circle cx="370" r="8"/><circle cx="500" r="8"/><circle cx="630" r="8"/><circle cx="750" r="8"/></g>
+    <g transform="translate(0 530)"><circle cx="240" r="8"/><circle cx="370" r="8"/><circle cx="500" r="8"/><circle cx="630" r="8"/><circle cx="750" r="8"/></g>
+  </g>
+
+  <g font-size="15" fill="#0B1230" text-anchor="middle">
+    <g transform="translate(0 238)"><text x="240">React</text><text x="370">Next.js</text><text x="500">Vue</text><text x="630">Angular</text><text x="750">Flutter</text></g>
+    <g transform="translate(0 328)"><text x="240">Spring Boot</text><text x="370">NestJS</text><text x="500">Django</text><text x="630">FastAPI</text><text x="750">Laravel</text></g>
+    <g transform="translate(0 418)"><text x="240">Docker</text><text x="370">Kubernetes</text><text x="500">Terraform</text><text x="630">Jenkins</text><text x="750">SonarQube</text></g>
+    <g transform="translate(0 508)"><text x="240">PyTorch</text><text x="370">TensorFlow</text><text x="500">Keras</text><text x="630">Hugging Face</text><text x="750">spaCy</text></g>
+  </g>
+
+  <circle cx="925" cy="395" r="17" fill="#FFFFFF" stroke="#0B1230" stroke-width="6"/>
+  <text x="940" y="443" font-size="16" font-weight="700" text-anchor="middle" fill="#0B1230">Production</text>
+
+  <g stroke="#FFFFFF" stroke-width="3">
+    <circle r="8" fill="#3457E8"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#a"/></animateMotion></circle>
+    <circle r="8" fill="#E5484D"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+    <circle r="8" fill="#0F9D8A"><animateMotion dur="8s" repeatCount="indefinite"><mpath href="#c"/></animateMotion></circle>
+    <circle r="8" fill="#E08A00"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#d"/></animateMotion></circle>
+  </g>
+
+  <path d="M48 580H952M48 730H952" stroke="#D8DEEA"/>
+
+  <g fill="#0B1230" font-size="19" font-weight="700">
+    <text x="48" y="625">AI Car Recommendation</text>
+    <text x="370" y="625">Hospital Management</text>
+    <text x="680" y="625">E-Commerce Platform</text>
+  </g>
+  <g fill="#5B6685" font-size="15">
+    <text x="48" y="656">Machine learning for car choice</text>
+    <text x="370" y="656">Hospital operations system</text>
+    <text x="680" y="656">Full-stack online store</text>
+    <text x="48" y="692">2024</text>
+    <text x="370" y="692">2023</text>
+    <text x="680" y="692">2023</text>
+  </g>
+
+  <g fill="#0B1230" font-size="17" font-weight="700">
+    <text x="48" y="775">AWS Solutions Architect</text>
+    <text x="370" y="775">CKA and Scrum Master</text>
+    <text x="680" y="775">HayCarb System</text>
+  </g>
+  <g fill="#5B6685" font-size="15">
+    <text x="48" y="803">In progress</text>
+    <text x="370" y="803">Planned</text>
+    <text x="680" y="803">Project competition winner</text>
+  </g>
+</svg>
