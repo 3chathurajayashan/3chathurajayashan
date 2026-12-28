@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" font-family="Consolas, Menlo, monospace">
+  <rect width="1000" height="300" rx="18" fill="#0D1117" stroke="#30363D"/>
+  <circle cx="30" cy="28" r="7" fill="#FF5F57"/><circle cx="54" cy="28" r="7" fill="#FEBC2E"/><circle cx="78" cy="28" r="7" fill="#28C840"/>
+  <path d="M0 54H1000" stroke="#30363D"/>
+  <g font-size="20" fill="#E6EDF3">
+    <text x="32" y="98" fill="#5CE1E6">$ whoami</text>
+    <text x="32" y="132" opacity="0">Chathura Jayashan, software engineering undergraduate<set attributeName="opacity" to="1" begin="1s"/></text>
+    <text x="32" y="180" fill="#5CE1E6" opacity="0">$ cat focus.txt<set attributeName="opacity" to="1" begin="2s"/></text>
+    <text x="32" y="214" opacity="0">Full-stack systems, secure delivery, intelligent automation<set attributeName="opacity" to="1" begin="3s"/></text>
+    <text x="32" y="262" fill="#5CE1E6" opacity="0">$<set attributeName="opacity" to="1" begin="4s"/></text>
+  </g>
+  <rect x="56" y="244" width="11" height="22" fill="#E6EDF3"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
