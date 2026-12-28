@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <clipPath id="c"><rect width="1000" height="320" rx="24"/></clipPath>
+    <filter id="f" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="55"/></filter>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="320" fill="#070B1F"/>
+    <g filter="url(#f)" opacity=".75">
+      <circle cx="180" cy="60" r="130" fill="#4C6FFF"><animate attributeName="cx" values="180;430;180" dur="12s" repeatCount="indefinite"/></circle>
+      <circle cx="760" cy="270" r="140" fill="#0FB5A6"><animate attributeName="cx" values="760;540;760" dur="14s" repeatCount="indefinite"/></circle>
+      <circle cx="880" cy="40" r="100" fill="#8B5CF6"><animate attributeName="cy" values="40;170;40" dur="10s" repeatCount="indefinite"/></circle>
+    </g>
+    <g text-anchor="middle" fill="#FFFFFF">
+      <text x="500" y="165" font-size="72" font-weight="700" letter-spacing="-2">Chathura Jayashan</text>
+      <text x="500" y="215" font-size="21">Full-stack development, DevSecOps and AI</text>
+    </g>
+  </g>
+</svg>
